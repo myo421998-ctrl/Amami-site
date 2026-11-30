@@ -1,2 +1,2 @@
-# Amami-site
+# Amamio-site
 My personal website
